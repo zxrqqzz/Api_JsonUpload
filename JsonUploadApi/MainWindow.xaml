@@ -1,0 +1,37 @@
+﻿<Window x:Class="JsonUploadApi.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:JsonUploadApi"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- 上传按钮 -->
+        <Button Grid.Row="0" 
+                x:Name="UploadButton" 
+                Content="📤 上传 JSON 数据" 
+                HorizontalAlignment="Left" 
+                Padding="20,10" 
+                FontSize="16"
+                Click="UploadButton_Click"
+                IsEnabled="True"/>
+
+        <!-- 日志显示区域 -->
+        <TextBox Grid.Row="1" 
+                 x:Name="LogTextBox"
+                 Margin="0,10,0,0"
+                 TextWrapping="Wrap"
+                 AcceptsReturn="True"
+                 IsReadOnly="True"
+                 VerticalScrollBarVisibility="Visible"
+                 FontFamily="Consolas" 
+                 FontSize="13"
+                 Background="#F5F5F5"/>
+    </Grid>
+</Window>
