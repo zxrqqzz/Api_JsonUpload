@@ -23,7 +23,7 @@ namespace JsonUploadApi
         public MainWindow()
         {
             InitializeComponent();
-            _httpClient.Timeout = TimeSpan.FromMilliseconds(1); // 1毫秒超时
+            //_httpClient.Timeout = TimeSpan.FromMilliseconds(1); // 1毫秒超时
             AppendLog("程序已启动，等待操作...");
         }
 
